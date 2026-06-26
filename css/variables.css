@@ -1,0 +1,71 @@
+/* ============================================================
+   GestorEPN — Variables globales y reset
+   ============================================================ */
+:root {
+  /* Superficies */
+  --bg:        #F5F5F3;
+  --surface:   #FFFFFF;
+  --border:    rgba(0,0,0,0.12);
+  --border-md: rgba(0,0,0,0.22);
+
+  /* Texto */
+  --text:   #1A1A18;
+  --muted:  #6B6B67;
+  --hint:   #9B9B97;
+
+  /* Paleta azul — Nodo Orellana / primario */
+  --blue-50:  #E6F1FB;
+  --blue-600: #185FA5;
+  --blue-800: #0C447C;
+
+  /* Paleta ámbar — Nodo El Bosque */
+  --amber-50:  #FAEEDA;
+  --amber-600: #854F0B;
+  --amber-800: #633806;
+
+  /* Estados */
+  --green-50:  #EAF3DE;
+  --green-800: #27500A;
+  --green-600: #3B8C12;
+  --red-50:    #FCEBEB;
+  --red-600:   #A32D2D;
+  --red-800:   #791F1F;
+
+  /* Módulos */
+  --purple-50:  #EEEDFE;
+  --purple-600: #534AB7;
+  --purple-800: #3C3489;
+  --teal-50:    #E1F5EE;
+  --teal-600:   #0D8A6A;
+  --teal-800:   #085041;
+  --gray-50:    #F1EFE8;
+  --gray-800:   #444441;
+  --coral-50:   #FAECE7;
+  --coral-800:  #712B13;
+  --orange-50:  #FEF0E7;
+  --orange-800: #7A3210;
+
+  /* Radios */
+  --r-sm: 6px;
+  --r-md: 8px;
+  --r-lg: 12px;
+
+  /* Sidebar */
+  --sidebar-w: 240px;
+  --topbar-h:  56px;
+  --tabs-h:    41px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.mono { font-family: 'JetBrains Mono', monospace; }
